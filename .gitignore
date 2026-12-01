@@ -1,0 +1,4 @@
+solution
+*.dSYM/
+input.txt
+.DS_Store
